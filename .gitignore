@@ -20,7 +20,6 @@ obj\Debug
 npm-debug.log*
 
 # Env files
-.env
 .env*.local
 !.env.example
 
@@ -31,3 +30,7 @@ npm-debug.log*
 # Claude Code local session state
 /.claude/
 
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
